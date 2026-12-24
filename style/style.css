@@ -1,0 +1,139 @@
+kode css jangan lupa masukin ke style.css nya yaa
+
+:root {
+    --warna-utama: #0f766e;        /* teal: tombol, aksen */
+    --warna-utama-gelap: #14532d;  /* hijau gelap: gradasi hero */
+    --warna-aksen: #f59e0b;        /* kuning: tombol hero */
+    --warna-gelap: #212529;        /* navbar & footer */
+    --warna-latar: #f8f9fa;        /* latar section produk */
+    --warna-teks-abu: #6c757d;     /* teks deskripsi */
+    --warna-wa: #198754;           /* hijau WhatsApp */
+    --warna-wa-hover: #157347;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-custom {
+    background-color: var(--warna-gelap);
+}
+.navbar-custom .navbar-brand { font-weight: 700; }
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: #ffffff;
+}
+.navbar-custom .nav-link:hover {
+    color: var(--warna-aksen);
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--warna-utama-gelap), var(--warna-utama));
+}
+.hero h1 { font-weight: 700; }
+.hero h1,
+.hero p {
+    color: #ffffff;
+}
+.btn-hero {
+    background-color: var(--warna-aksen);
+    border: none;
+    color: #212529;
+    font-weight: 700;
+}
+.btn-hero:hover {
+    background-color: #d97706;
+    color: #212529;
+}
+
+/* ---------- Judul section ---------- */
+.judul-section {
+    font-weight: 700;
+    text-align: center;
+}
+.subjudul-section {
+    color: var(--warna-teks-abu);
+    text-align: center;
+}
+
+/* ---------- Section produk ---------- */
+.section-produk {
+    background-color: var(--warna-latar);
+}
+
+/* ---------- Card (profil & produk) ---------- */
+.card-custom {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.5s, box-shadow 0.2s;
+}
+.card-custom:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+.card-custom .card-title-custom {
+    font-weight: 700;
+}
+.card-custom .card-text-custom {
+    color: var(--warna-teks-abu);
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 14px 14px 0 0;
+}
+.ikon-profil {
+    font-size: 2.5rem;
+}
+
+/* ---------- Badge ---------- */
+.badge-custom {
+    background-color: var(--warna-utama);
+    color: #ffffff;
+}
+
+/* ---------- Tombol WhatsApp ---------- */
+.btn-wa {
+    background-color: var(--warna-wa);
+    border: none;
+    color: #ffffff;
+    font-weight: 600;
+}
+.btn-wa:hover {
+    background-color: var(--warna-wa-hover);
+    color: #ffffff;
+}
+
+/* ---------- Footer ---------- */
+.footer-custom {
+    background-color: var(--warna-gelap);
+    color: #ffffff;
+    text-align: center;
+}
+
+/* ---------- Form tambah produk ---------- */
+.form-label-custom {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+.btn-batal {
+    background-color: #e9ecef;
+    border: none;
+    color: #212529;
+    font-weight: 600;
+}
+.btn-batal:hover {
+    background-color: #dee2e6;
+    color: #212529;
+}
+
+/* Tombol Tambah Produk di hero */
+.btn-tambah {
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    font-weight: 700;
+    margin-left: 8px;
+}
+.btn-tambah:hover {
+    background-color: #ffffff;
+    color: var(--warna-utama);
+}
